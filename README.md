@@ -1,7 +1,7 @@
 # crea4crea — Android Apps
 
 Independent Android app development.  
-Author: Konstantin Zhuravitsky.
+Author: Konstantin Zhuravitski.
 
 ## Apps
 
