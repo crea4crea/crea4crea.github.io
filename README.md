@@ -7,7 +7,7 @@ Author: Konstantin Zhuravitski.
 
 ### 1. Dice Random 3D
 A 3D polyhedral dice simulator (D4–D20) for tabletop and role-playing games, built with OpenGL ES and Jetpack Compose.
-- Project page & APK: [Dice-Random-3D](https://github.com)
+- Project page & APK: [Dice-Random-3D](https://crea4crea.github.io/Dice-Random-3D/)
 - Download latest release: [Releases](https://github.com)
 
 ---
